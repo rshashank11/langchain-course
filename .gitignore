@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+pip-wheel-metadata/
+.env
+.venv/
+venv/
+
+# VS Code
+.vscode/
+.history/
+
+# Mac
+.DS_Store
+
+# PyCharm / IntelliJ
+.idea/
+
+# Byte-compiled / logs
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+
+# Local environment / editor files
+*.swp
+*~
